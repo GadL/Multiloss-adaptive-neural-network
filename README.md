@@ -56,7 +56,6 @@ This folder is a self-contained runnable package for:
 
 ## Quick start (macOS/Linux)
 ```bash
-cd /Users/gad1/Desktop/ChargedParticleLossLab_Package_2026-11-04
 python3 -m pip install -r requirements.txt
 python3 smoke_test.py
 ```
@@ -69,19 +68,16 @@ python3 smoke_test.py
 
 ### CLI one-command
 ```bash
-cd /Users/gad1/Desktop/ChargedParticleLossLab_Package_2026-11-04
 python3 one_click_run.py --mode quick
 ```
 
 Optional full profile:
 ```bash
-cd /Users/gad1/Desktop/ChargedParticleLossLab_Package_2026-11-04
 python3 one_click_run.py --mode full
 ```
 
 ## Quick start (Windows PowerShell)
 ```powershell
-cd C:\Users\<you>\Desktop\ChargedParticleLossLab_Package_2026-11-04
 py -3 -m pip install -r requirements.txt
 py -3 smoke_test.py
 ```
@@ -90,13 +86,11 @@ py -3 smoke_test.py
 
 ### macOS/Linux
 ```bash
-cd /Users/gad1/Desktop/ChargedParticleLossLab_Package_2026-11-04
 bash run_dryrun.sh
 ```
 
 ### Windows
 ```powershell
-cd C:\Users\<you>\Desktop\ChargedParticleLossLab_Package_2026-11-04
 powershell -ExecutionPolicy Bypass -File .\run_dryrun.ps1
 ```
 
@@ -104,13 +98,11 @@ powershell -ExecutionPolicy Bypass -File .\run_dryrun.ps1
 
 ### macOS/Linux
 ```bash
-cd /Users/gad1/Desktop/ChargedParticleLossLab_Package_2026-11-04
 bash run_full.sh
 ```
 
 ### Windows
 ```powershell
-cd C:\Users\<you>\Desktop\ChargedParticleLossLab_Package_2026-11-04
 powershell -ExecutionPolicy Bypass -File .\run_full.ps1
 ```
 
@@ -162,7 +154,6 @@ powershell -ExecutionPolicy Bypass -File .\run_full.ps1
 
 ### Resume command example
 ```bash
-cd /Users/gad1/Desktop/ChargedParticleLossLab_Package_2026-11-04
 python3 run_experiments.py \
 	--output-dir outputs_heavy_eta_2026-11-04 \
 	--resume \
@@ -183,7 +174,6 @@ python3 run_experiments.py \
 
 ### External CSV example (file may be in use)
 ```bash
-cd /Users/gad1/Desktop/ChargedParticleLossLab_Package_2026-11-04
 python3 run_experiments.py \
 	--output-dir outputs_from_external_csv \
 	--particle-csv /path/to/shared/particle_data.csv \
