@@ -1,0 +1,44 @@
+[
+ {
+  "name": "single_physics__mult_2_2_3",
+  "mode": "static",
+  "schedule_name": null,
+  "adaptive": false,
+  "loss_family": "single",
+  "comparison_static_config": "single_physics",
+  "variant_kind": "stage4_mult",
+  "static_weights": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "freq_rad_per_epoch": null,
+  "phase_offset": 0.0,
+  "static_multipliers": [
+   2.0,
+   2.0,
+   3.0
+  ]
+ },
+ {
+  "name": "binary_mae_physics_0.2_0.8__mult_3_0.5_2",
+  "mode": "static",
+  "schedule_name": null,
+  "adaptive": false,
+  "loss_family": "binary",
+  "comparison_static_config": "binary_mae_physics_0.2_0.8",
+  "variant_kind": "stage4_mult",
+  "static_weights": [
+   0.0,
+   0.2,
+   0.8
+  ],
+  "freq_rad_per_epoch": null,
+  "phase_offset": 0.0,
+  "static_multipliers": [
+   3.0,
+   0.5,
+   2.0
+  ]
+ }
+]

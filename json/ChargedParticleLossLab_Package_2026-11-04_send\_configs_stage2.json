@@ -1,0 +1,1058 @@
+[
+ {
+  "name": "binary_rmse_mae_0.5_0.5__nnadaptive_shifted_sine__freq1",
+  "mode": "nn_adaptive",
+  "schedule_name": "shifted_sine",
+  "adaptive": true,
+  "loss_family": "binary",
+  "comparison_static_config": "binary_rmse_mae_0.5_0.5",
+  "variant_kind": "stage2_freq",
+  "static_weights": [
+   0.5,
+   0.5,
+   0.0
+  ],
+  "freq_rad_per_epoch": 1.0,
+  "phase_offset": 0.0
+ },
+ {
+  "name": "binary_rmse_mae_0.5_0.5__nnadaptive_shifted_sine__freq4",
+  "mode": "nn_adaptive",
+  "schedule_name": "shifted_sine",
+  "adaptive": true,
+  "loss_family": "binary",
+  "comparison_static_config": "binary_rmse_mae_0.5_0.5",
+  "variant_kind": "stage2_freq",
+  "static_weights": [
+   0.5,
+   0.5,
+   0.0
+  ],
+  "freq_rad_per_epoch": 4.0,
+  "phase_offset": 0.0
+ },
+ {
+  "name": "binary_rmse_mae_0.5_0.5__nnadaptive_shifted_sine__freq6",
+  "mode": "nn_adaptive",
+  "schedule_name": "shifted_sine",
+  "adaptive": true,
+  "loss_family": "binary",
+  "comparison_static_config": "binary_rmse_mae_0.5_0.5",
+  "variant_kind": "stage2_freq",
+  "static_weights": [
+   0.5,
+   0.5,
+   0.0
+  ],
+  "freq_rad_per_epoch": 6.0,
+  "phase_offset": 0.0
+ },
+ {
+  "name": "binary_rmse_mae_0.5_0.5__nnadaptive_shifted_sine__freq8",
+  "mode": "nn_adaptive",
+  "schedule_name": "shifted_sine",
+  "adaptive": true,
+  "loss_family": "binary",
+  "comparison_static_config": "binary_rmse_mae_0.5_0.5",
+  "variant_kind": "stage2_freq",
+  "static_weights": [
+   0.5,
+   0.5,
+   0.0
+  ],
+  "freq_rad_per_epoch": 8.0,
+  "phase_offset": 0.0
+ },
+ {
+  "name": "binary_rmse_mae_0.5_0.5__nnadaptive_shifted_sine__freq10",
+  "mode": "nn_adaptive",
+  "schedule_name": "shifted_sine",
+  "adaptive": true,
+  "loss_family": "binary",
+  "comparison_static_config": "binary_rmse_mae_0.5_0.5",
+  "variant_kind": "stage2_freq",
+  "static_weights": [
+   0.5,
+   0.5,
+   0.0
+  ],
+  "freq_rad_per_epoch": 10.0,
+  "phase_offset": 0.0
+ },
+ {
+  "name": "binary_rmse_mae_0.5_0.5__nnadaptive_shifted_sine__freq12",
+  "mode": "nn_adaptive",
+  "schedule_name": "shifted_sine",
+  "adaptive": true,
+  "loss_family": "binary",
+  "comparison_static_config": "binary_rmse_mae_0.5_0.5",
+  "variant_kind": "stage2_freq",
+  "static_weights": [
+   0.5,
+   0.5,
+   0.0
+  ],
+  "freq_rad_per_epoch": 12.0,
+  "phase_offset": 0.0
+ },
+ {
+  "name": "binary_rmse_mae_0.5_0.5__nnadaptive_shifted_sine__freq14",
+  "mode": "nn_adaptive",
+  "schedule_name": "shifted_sine",
+  "adaptive": true,
+  "loss_family": "binary",
+  "comparison_static_config": "binary_rmse_mae_0.5_0.5",
+  "variant_kind": "stage2_freq",
+  "static_weights": [
+   0.5,
+   0.5,
+   0.0
+  ],
+  "freq_rad_per_epoch": 14.0,
+  "phase_offset": 0.0
+ },
+ {
+  "name": "binary_rmse_mae_0.5_0.5__nnadaptive_shifted_sine__freq16",
+  "mode": "nn_adaptive",
+  "schedule_name": "shifted_sine",
+  "adaptive": true,
+  "loss_family": "binary",
+  "comparison_static_config": "binary_rmse_mae_0.5_0.5",
+  "variant_kind": "stage2_freq",
+  "static_weights": [
+   0.5,
+   0.5,
+   0.0
+  ],
+  "freq_rad_per_epoch": 16.0,
+  "phase_offset": 0.0
+ },
+ {
+  "name": "binary_rmse_mae_0.5_0.5__nnadaptive_shifted_sine__freq18",
+  "mode": "nn_adaptive",
+  "schedule_name": "shifted_sine",
+  "adaptive": true,
+  "loss_family": "binary",
+  "comparison_static_config": "binary_rmse_mae_0.5_0.5",
+  "variant_kind": "stage2_freq",
+  "static_weights": [
+   0.5,
+   0.5,
+   0.0
+  ],
+  "freq_rad_per_epoch": 18.0,
+  "phase_offset": 0.0
+ },
+ {
+  "name": "binary_rmse_physics_0.8_0.2__nnadaptive_shifted_sine__freq1",
+  "mode": "nn_adaptive",
+  "schedule_name": "shifted_sine",
+  "adaptive": true,
+  "loss_family": "binary",
+  "comparison_static_config": "binary_rmse_physics_0.8_0.2",
+  "variant_kind": "stage2_freq",
+  "static_weights": [
+   0.8,
+   0.0,
+   0.2
+  ],
+  "freq_rad_per_epoch": 1.0,
+  "phase_offset": 0.0
+ },
+ {
+  "name": "binary_rmse_physics_0.8_0.2__nnadaptive_shifted_sine__freq4",
+  "mode": "nn_adaptive",
+  "schedule_name": "shifted_sine",
+  "adaptive": true,
+  "loss_family": "binary",
+  "comparison_static_config": "binary_rmse_physics_0.8_0.2",
+  "variant_kind": "stage2_freq",
+  "static_weights": [
+   0.8,
+   0.0,
+   0.2
+  ],
+  "freq_rad_per_epoch": 4.0,
+  "phase_offset": 0.0
+ },
+ {
+  "name": "binary_rmse_physics_0.8_0.2__nnadaptive_shifted_sine__freq6",
+  "mode": "nn_adaptive",
+  "schedule_name": "shifted_sine",
+  "adaptive": true,
+  "loss_family": "binary",
+  "comparison_static_config": "binary_rmse_physics_0.8_0.2",
+  "variant_kind": "stage2_freq",
+  "static_weights": [
+   0.8,
+   0.0,
+   0.2
+  ],
+  "freq_rad_per_epoch": 6.0,
+  "phase_offset": 0.0
+ },
+ {
+  "name": "binary_rmse_physics_0.8_0.2__nnadaptive_shifted_sine__freq8",
+  "mode": "nn_adaptive",
+  "schedule_name": "shifted_sine",
+  "adaptive": true,
+  "loss_family": "binary",
+  "comparison_static_config": "binary_rmse_physics_0.8_0.2",
+  "variant_kind": "stage2_freq",
+  "static_weights": [
+   0.8,
+   0.0,
+   0.2
+  ],
+  "freq_rad_per_epoch": 8.0,
+  "phase_offset": 0.0
+ },
+ {
+  "name": "binary_rmse_physics_0.8_0.2__nnadaptive_shifted_sine__freq10",
+  "mode": "nn_adaptive",
+  "schedule_name": "shifted_sine",
+  "adaptive": true,
+  "loss_family": "binary",
+  "comparison_static_config": "binary_rmse_physics_0.8_0.2",
+  "variant_kind": "stage2_freq",
+  "static_weights": [
+   0.8,
+   0.0,
+   0.2
+  ],
+  "freq_rad_per_epoch": 10.0,
+  "phase_offset": 0.0
+ },
+ {
+  "name": "binary_rmse_physics_0.8_0.2__nnadaptive_shifted_sine__freq12",
+  "mode": "nn_adaptive",
+  "schedule_name": "shifted_sine",
+  "adaptive": true,
+  "loss_family": "binary",
+  "comparison_static_config": "binary_rmse_physics_0.8_0.2",
+  "variant_kind": "stage2_freq",
+  "static_weights": [
+   0.8,
+   0.0,
+   0.2
+  ],
+  "freq_rad_per_epoch": 12.0,
+  "phase_offset": 0.0
+ },
+ {
+  "name": "binary_rmse_physics_0.8_0.2__nnadaptive_shifted_sine__freq14",
+  "mode": "nn_adaptive",
+  "schedule_name": "shifted_sine",
+  "adaptive": true,
+  "loss_family": "binary",
+  "comparison_static_config": "binary_rmse_physics_0.8_0.2",
+  "variant_kind": "stage2_freq",
+  "static_weights": [
+   0.8,
+   0.0,
+   0.2
+  ],
+  "freq_rad_per_epoch": 14.0,
+  "phase_offset": 0.0
+ },
+ {
+  "name": "binary_rmse_physics_0.8_0.2__nnadaptive_shifted_sine__freq16",
+  "mode": "nn_adaptive",
+  "schedule_name": "shifted_sine",
+  "adaptive": true,
+  "loss_family": "binary",
+  "comparison_static_config": "binary_rmse_physics_0.8_0.2",
+  "variant_kind": "stage2_freq",
+  "static_weights": [
+   0.8,
+   0.0,
+   0.2
+  ],
+  "freq_rad_per_epoch": 16.0,
+  "phase_offset": 0.0
+ },
+ {
+  "name": "binary_rmse_physics_0.8_0.2__nnadaptive_shifted_sine__freq18",
+  "mode": "nn_adaptive",
+  "schedule_name": "shifted_sine",
+  "adaptive": true,
+  "loss_family": "binary",
+  "comparison_static_config": "binary_rmse_physics_0.8_0.2",
+  "variant_kind": "stage2_freq",
+  "static_weights": [
+   0.8,
+   0.0,
+   0.2
+  ],
+  "freq_rad_per_epoch": 18.0,
+  "phase_offset": 0.0
+ },
+ {
+  "name": "ternary_2__nnadaptive_shifted_sine__freq1",
+  "mode": "nn_adaptive",
+  "schedule_name": "shifted_sine",
+  "adaptive": true,
+  "loss_family": "ternary",
+  "comparison_static_config": "ternary_2",
+  "variant_kind": "stage2_freq",
+  "static_weights": [
+   0.6,
+   0.2,
+   0.2
+  ],
+  "freq_rad_per_epoch": 1.0,
+  "phase_offset": 0.0
+ },
+ {
+  "name": "ternary_2__nnadaptive_shifted_sine__freq4",
+  "mode": "nn_adaptive",
+  "schedule_name": "shifted_sine",
+  "adaptive": true,
+  "loss_family": "ternary",
+  "comparison_static_config": "ternary_2",
+  "variant_kind": "stage2_freq",
+  "static_weights": [
+   0.6,
+   0.2,
+   0.2
+  ],
+  "freq_rad_per_epoch": 4.0,
+  "phase_offset": 0.0
+ },
+ {
+  "name": "ternary_2__nnadaptive_shifted_sine__freq6",
+  "mode": "nn_adaptive",
+  "schedule_name": "shifted_sine",
+  "adaptive": true,
+  "loss_family": "ternary",
+  "comparison_static_config": "ternary_2",
+  "variant_kind": "stage2_freq",
+  "static_weights": [
+   0.6,
+   0.2,
+   0.2
+  ],
+  "freq_rad_per_epoch": 6.0,
+  "phase_offset": 0.0
+ },
+ {
+  "name": "ternary_2__nnadaptive_shifted_sine__freq8",
+  "mode": "nn_adaptive",
+  "schedule_name": "shifted_sine",
+  "adaptive": true,
+  "loss_family": "ternary",
+  "comparison_static_config": "ternary_2",
+  "variant_kind": "stage2_freq",
+  "static_weights": [
+   0.6,
+   0.2,
+   0.2
+  ],
+  "freq_rad_per_epoch": 8.0,
+  "phase_offset": 0.0
+ },
+ {
+  "name": "ternary_2__nnadaptive_shifted_sine__freq10",
+  "mode": "nn_adaptive",
+  "schedule_name": "shifted_sine",
+  "adaptive": true,
+  "loss_family": "ternary",
+  "comparison_static_config": "ternary_2",
+  "variant_kind": "stage2_freq",
+  "static_weights": [
+   0.6,
+   0.2,
+   0.2
+  ],
+  "freq_rad_per_epoch": 10.0,
+  "phase_offset": 0.0
+ },
+ {
+  "name": "ternary_2__nnadaptive_shifted_sine__freq12",
+  "mode": "nn_adaptive",
+  "schedule_name": "shifted_sine",
+  "adaptive": true,
+  "loss_family": "ternary",
+  "comparison_static_config": "ternary_2",
+  "variant_kind": "stage2_freq",
+  "static_weights": [
+   0.6,
+   0.2,
+   0.2
+  ],
+  "freq_rad_per_epoch": 12.0,
+  "phase_offset": 0.0
+ },
+ {
+  "name": "ternary_2__nnadaptive_shifted_sine__freq14",
+  "mode": "nn_adaptive",
+  "schedule_name": "shifted_sine",
+  "adaptive": true,
+  "loss_family": "ternary",
+  "comparison_static_config": "ternary_2",
+  "variant_kind": "stage2_freq",
+  "static_weights": [
+   0.6,
+   0.2,
+   0.2
+  ],
+  "freq_rad_per_epoch": 14.0,
+  "phase_offset": 0.0
+ },
+ {
+  "name": "ternary_2__nnadaptive_shifted_sine__freq16",
+  "mode": "nn_adaptive",
+  "schedule_name": "shifted_sine",
+  "adaptive": true,
+  "loss_family": "ternary",
+  "comparison_static_config": "ternary_2",
+  "variant_kind": "stage2_freq",
+  "static_weights": [
+   0.6,
+   0.2,
+   0.2
+  ],
+  "freq_rad_per_epoch": 16.0,
+  "phase_offset": 0.0
+ },
+ {
+  "name": "ternary_2__nnadaptive_shifted_sine__freq18",
+  "mode": "nn_adaptive",
+  "schedule_name": "shifted_sine",
+  "adaptive": true,
+  "loss_family": "ternary",
+  "comparison_static_config": "ternary_2",
+  "variant_kind": "stage2_freq",
+  "static_weights": [
+   0.6,
+   0.2,
+   0.2
+  ],
+  "freq_rad_per_epoch": 18.0,
+  "phase_offset": 0.0
+ },
+ {
+  "name": "ternary_3__adaptive_exp_freq_abs_sine__freq1",
+  "mode": "adaptive",
+  "schedule_name": "exp_freq_abs_sine",
+  "adaptive": true,
+  "loss_family": "ternary",
+  "comparison_static_config": "ternary_3",
+  "variant_kind": "stage2_freq",
+  "static_weights": [
+   0.2,
+   0.6,
+   0.2
+  ],
+  "freq_rad_per_epoch": 1.0,
+  "phase_offset": 0.0
+ },
+ {
+  "name": "ternary_3__adaptive_exp_freq_abs_sine__freq4",
+  "mode": "adaptive",
+  "schedule_name": "exp_freq_abs_sine",
+  "adaptive": true,
+  "loss_family": "ternary",
+  "comparison_static_config": "ternary_3",
+  "variant_kind": "stage2_freq",
+  "static_weights": [
+   0.2,
+   0.6,
+   0.2
+  ],
+  "freq_rad_per_epoch": 4.0,
+  "phase_offset": 0.0
+ },
+ {
+  "name": "ternary_3__adaptive_exp_freq_abs_sine__freq6",
+  "mode": "adaptive",
+  "schedule_name": "exp_freq_abs_sine",
+  "adaptive": true,
+  "loss_family": "ternary",
+  "comparison_static_config": "ternary_3",
+  "variant_kind": "stage2_freq",
+  "static_weights": [
+   0.2,
+   0.6,
+   0.2
+  ],
+  "freq_rad_per_epoch": 6.0,
+  "phase_offset": 0.0
+ },
+ {
+  "name": "ternary_3__adaptive_exp_freq_abs_sine__freq8",
+  "mode": "adaptive",
+  "schedule_name": "exp_freq_abs_sine",
+  "adaptive": true,
+  "loss_family": "ternary",
+  "comparison_static_config": "ternary_3",
+  "variant_kind": "stage2_freq",
+  "static_weights": [
+   0.2,
+   0.6,
+   0.2
+  ],
+  "freq_rad_per_epoch": 8.0,
+  "phase_offset": 0.0
+ },
+ {
+  "name": "ternary_3__adaptive_exp_freq_abs_sine__freq10",
+  "mode": "adaptive",
+  "schedule_name": "exp_freq_abs_sine",
+  "adaptive": true,
+  "loss_family": "ternary",
+  "comparison_static_config": "ternary_3",
+  "variant_kind": "stage2_freq",
+  "static_weights": [
+   0.2,
+   0.6,
+   0.2
+  ],
+  "freq_rad_per_epoch": 10.0,
+  "phase_offset": 0.0
+ },
+ {
+  "name": "ternary_3__adaptive_exp_freq_abs_sine__freq12",
+  "mode": "adaptive",
+  "schedule_name": "exp_freq_abs_sine",
+  "adaptive": true,
+  "loss_family": "ternary",
+  "comparison_static_config": "ternary_3",
+  "variant_kind": "stage2_freq",
+  "static_weights": [
+   0.2,
+   0.6,
+   0.2
+  ],
+  "freq_rad_per_epoch": 12.0,
+  "phase_offset": 0.0
+ },
+ {
+  "name": "ternary_3__adaptive_exp_freq_abs_sine__freq14",
+  "mode": "adaptive",
+  "schedule_name": "exp_freq_abs_sine",
+  "adaptive": true,
+  "loss_family": "ternary",
+  "comparison_static_config": "ternary_3",
+  "variant_kind": "stage2_freq",
+  "static_weights": [
+   0.2,
+   0.6,
+   0.2
+  ],
+  "freq_rad_per_epoch": 14.0,
+  "phase_offset": 0.0
+ },
+ {
+  "name": "ternary_3__adaptive_exp_freq_abs_sine__freq16",
+  "mode": "adaptive",
+  "schedule_name": "exp_freq_abs_sine",
+  "adaptive": true,
+  "loss_family": "ternary",
+  "comparison_static_config": "ternary_3",
+  "variant_kind": "stage2_freq",
+  "static_weights": [
+   0.2,
+   0.6,
+   0.2
+  ],
+  "freq_rad_per_epoch": 16.0,
+  "phase_offset": 0.0
+ },
+ {
+  "name": "ternary_3__adaptive_exp_freq_abs_sine__freq18",
+  "mode": "adaptive",
+  "schedule_name": "exp_freq_abs_sine",
+  "adaptive": true,
+  "loss_family": "ternary",
+  "comparison_static_config": "ternary_3",
+  "variant_kind": "stage2_freq",
+  "static_weights": [
+   0.2,
+   0.6,
+   0.2
+  ],
+  "freq_rad_per_epoch": 18.0,
+  "phase_offset": 0.0
+ },
+ {
+  "name": "single_rmse",
+  "mode": "static",
+  "schedule_name": null,
+  "adaptive": false,
+  "loss_family": "single",
+  "comparison_static_config": "single_rmse",
+  "variant_kind": "stage2_static_ref",
+  "static_weights": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "freq_rad_per_epoch": null,
+  "phase_offset": 0.0
+ },
+ {
+  "name": "binary_rmse_mae_0.8_0.2__cyclic_abs_sine__freq1",
+  "mode": "cyclic",
+  "schedule_name": "abs_sine",
+  "adaptive": false,
+  "loss_family": "binary",
+  "comparison_static_config": "binary_rmse_mae_0.8_0.2",
+  "variant_kind": "stage2_freq",
+  "static_weights": [
+   0.8,
+   0.2,
+   0.0
+  ],
+  "freq_rad_per_epoch": 1.0,
+  "phase_offset": 0.0
+ },
+ {
+  "name": "binary_rmse_mae_0.8_0.2__cyclic_abs_sine__freq4",
+  "mode": "cyclic",
+  "schedule_name": "abs_sine",
+  "adaptive": false,
+  "loss_family": "binary",
+  "comparison_static_config": "binary_rmse_mae_0.8_0.2",
+  "variant_kind": "stage2_freq",
+  "static_weights": [
+   0.8,
+   0.2,
+   0.0
+  ],
+  "freq_rad_per_epoch": 4.0,
+  "phase_offset": 0.0
+ },
+ {
+  "name": "binary_rmse_mae_0.8_0.2__cyclic_abs_sine__freq6",
+  "mode": "cyclic",
+  "schedule_name": "abs_sine",
+  "adaptive": false,
+  "loss_family": "binary",
+  "comparison_static_config": "binary_rmse_mae_0.8_0.2",
+  "variant_kind": "stage2_freq",
+  "static_weights": [
+   0.8,
+   0.2,
+   0.0
+  ],
+  "freq_rad_per_epoch": 6.0,
+  "phase_offset": 0.0
+ },
+ {
+  "name": "binary_rmse_mae_0.8_0.2__cyclic_abs_sine__freq8",
+  "mode": "cyclic",
+  "schedule_name": "abs_sine",
+  "adaptive": false,
+  "loss_family": "binary",
+  "comparison_static_config": "binary_rmse_mae_0.8_0.2",
+  "variant_kind": "stage2_freq",
+  "static_weights": [
+   0.8,
+   0.2,
+   0.0
+  ],
+  "freq_rad_per_epoch": 8.0,
+  "phase_offset": 0.0
+ },
+ {
+  "name": "binary_rmse_mae_0.8_0.2__cyclic_abs_sine__freq10",
+  "mode": "cyclic",
+  "schedule_name": "abs_sine",
+  "adaptive": false,
+  "loss_family": "binary",
+  "comparison_static_config": "binary_rmse_mae_0.8_0.2",
+  "variant_kind": "stage2_freq",
+  "static_weights": [
+   0.8,
+   0.2,
+   0.0
+  ],
+  "freq_rad_per_epoch": 10.0,
+  "phase_offset": 0.0
+ },
+ {
+  "name": "binary_rmse_mae_0.8_0.2__cyclic_abs_sine__freq12",
+  "mode": "cyclic",
+  "schedule_name": "abs_sine",
+  "adaptive": false,
+  "loss_family": "binary",
+  "comparison_static_config": "binary_rmse_mae_0.8_0.2",
+  "variant_kind": "stage2_freq",
+  "static_weights": [
+   0.8,
+   0.2,
+   0.0
+  ],
+  "freq_rad_per_epoch": 12.0,
+  "phase_offset": 0.0
+ },
+ {
+  "name": "binary_rmse_mae_0.8_0.2__cyclic_abs_sine__freq14",
+  "mode": "cyclic",
+  "schedule_name": "abs_sine",
+  "adaptive": false,
+  "loss_family": "binary",
+  "comparison_static_config": "binary_rmse_mae_0.8_0.2",
+  "variant_kind": "stage2_freq",
+  "static_weights": [
+   0.8,
+   0.2,
+   0.0
+  ],
+  "freq_rad_per_epoch": 14.0,
+  "phase_offset": 0.0
+ },
+ {
+  "name": "binary_rmse_mae_0.8_0.2__cyclic_abs_sine__freq16",
+  "mode": "cyclic",
+  "schedule_name": "abs_sine",
+  "adaptive": false,
+  "loss_family": "binary",
+  "comparison_static_config": "binary_rmse_mae_0.8_0.2",
+  "variant_kind": "stage2_freq",
+  "static_weights": [
+   0.8,
+   0.2,
+   0.0
+  ],
+  "freq_rad_per_epoch": 16.0,
+  "phase_offset": 0.0
+ },
+ {
+  "name": "binary_rmse_mae_0.8_0.2__cyclic_abs_sine__freq18",
+  "mode": "cyclic",
+  "schedule_name": "abs_sine",
+  "adaptive": false,
+  "loss_family": "binary",
+  "comparison_static_config": "binary_rmse_mae_0.8_0.2",
+  "variant_kind": "stage2_freq",
+  "static_weights": [
+   0.8,
+   0.2,
+   0.0
+  ],
+  "freq_rad_per_epoch": 18.0,
+  "phase_offset": 0.0
+ },
+ {
+  "name": "binary_rmse_physics_0.2_0.8__adaptive_shifted_sine__freq1",
+  "mode": "adaptive",
+  "schedule_name": "shifted_sine",
+  "adaptive": true,
+  "loss_family": "binary",
+  "comparison_static_config": "binary_rmse_physics_0.2_0.8",
+  "variant_kind": "stage2_freq",
+  "static_weights": [
+   0.2,
+   0.0,
+   0.8
+  ],
+  "freq_rad_per_epoch": 1.0,
+  "phase_offset": 0.0
+ },
+ {
+  "name": "binary_rmse_physics_0.2_0.8__adaptive_shifted_sine__freq4",
+  "mode": "adaptive",
+  "schedule_name": "shifted_sine",
+  "adaptive": true,
+  "loss_family": "binary",
+  "comparison_static_config": "binary_rmse_physics_0.2_0.8",
+  "variant_kind": "stage2_freq",
+  "static_weights": [
+   0.2,
+   0.0,
+   0.8
+  ],
+  "freq_rad_per_epoch": 4.0,
+  "phase_offset": 0.0
+ },
+ {
+  "name": "binary_rmse_physics_0.2_0.8__adaptive_shifted_sine__freq6",
+  "mode": "adaptive",
+  "schedule_name": "shifted_sine",
+  "adaptive": true,
+  "loss_family": "binary",
+  "comparison_static_config": "binary_rmse_physics_0.2_0.8",
+  "variant_kind": "stage2_freq",
+  "static_weights": [
+   0.2,
+   0.0,
+   0.8
+  ],
+  "freq_rad_per_epoch": 6.0,
+  "phase_offset": 0.0
+ },
+ {
+  "name": "binary_rmse_physics_0.2_0.8__adaptive_shifted_sine__freq8",
+  "mode": "adaptive",
+  "schedule_name": "shifted_sine",
+  "adaptive": true,
+  "loss_family": "binary",
+  "comparison_static_config": "binary_rmse_physics_0.2_0.8",
+  "variant_kind": "stage2_freq",
+  "static_weights": [
+   0.2,
+   0.0,
+   0.8
+  ],
+  "freq_rad_per_epoch": 8.0,
+  "phase_offset": 0.0
+ },
+ {
+  "name": "binary_rmse_physics_0.2_0.8__adaptive_shifted_sine__freq10",
+  "mode": "adaptive",
+  "schedule_name": "shifted_sine",
+  "adaptive": true,
+  "loss_family": "binary",
+  "comparison_static_config": "binary_rmse_physics_0.2_0.8",
+  "variant_kind": "stage2_freq",
+  "static_weights": [
+   0.2,
+   0.0,
+   0.8
+  ],
+  "freq_rad_per_epoch": 10.0,
+  "phase_offset": 0.0
+ },
+ {
+  "name": "binary_rmse_physics_0.2_0.8__adaptive_shifted_sine__freq12",
+  "mode": "adaptive",
+  "schedule_name": "shifted_sine",
+  "adaptive": true,
+  "loss_family": "binary",
+  "comparison_static_config": "binary_rmse_physics_0.2_0.8",
+  "variant_kind": "stage2_freq",
+  "static_weights": [
+   0.2,
+   0.0,
+   0.8
+  ],
+  "freq_rad_per_epoch": 12.0,
+  "phase_offset": 0.0
+ },
+ {
+  "name": "binary_rmse_physics_0.2_0.8__adaptive_shifted_sine__freq14",
+  "mode": "adaptive",
+  "schedule_name": "shifted_sine",
+  "adaptive": true,
+  "loss_family": "binary",
+  "comparison_static_config": "binary_rmse_physics_0.2_0.8",
+  "variant_kind": "stage2_freq",
+  "static_weights": [
+   0.2,
+   0.0,
+   0.8
+  ],
+  "freq_rad_per_epoch": 14.0,
+  "phase_offset": 0.0
+ },
+ {
+  "name": "binary_rmse_physics_0.2_0.8__adaptive_shifted_sine__freq16",
+  "mode": "adaptive",
+  "schedule_name": "shifted_sine",
+  "adaptive": true,
+  "loss_family": "binary",
+  "comparison_static_config": "binary_rmse_physics_0.2_0.8",
+  "variant_kind": "stage2_freq",
+  "static_weights": [
+   0.2,
+   0.0,
+   0.8
+  ],
+  "freq_rad_per_epoch": 16.0,
+  "phase_offset": 0.0
+ },
+ {
+  "name": "binary_rmse_physics_0.2_0.8__adaptive_shifted_sine__freq18",
+  "mode": "adaptive",
+  "schedule_name": "shifted_sine",
+  "adaptive": true,
+  "loss_family": "binary",
+  "comparison_static_config": "binary_rmse_physics_0.2_0.8",
+  "variant_kind": "stage2_freq",
+  "static_weights": [
+   0.2,
+   0.0,
+   0.8
+  ],
+  "freq_rad_per_epoch": 18.0,
+  "phase_offset": 0.0
+ },
+ {
+  "name": "single_physics",
+  "mode": "static",
+  "schedule_name": null,
+  "adaptive": false,
+  "loss_family": "single",
+  "comparison_static_config": "single_physics",
+  "variant_kind": "stage2_static_ref",
+  "static_weights": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "freq_rad_per_epoch": null,
+  "phase_offset": 0.0
+ },
+ {
+  "name": "binary_mae_physics_0.2_0.8",
+  "mode": "static",
+  "schedule_name": null,
+  "adaptive": false,
+  "loss_family": "binary",
+  "comparison_static_config": "binary_mae_physics_0.2_0.8",
+  "variant_kind": "stage2_static_ref",
+  "static_weights": [
+   0.0,
+   0.2,
+   0.8
+  ],
+  "freq_rad_per_epoch": null,
+  "phase_offset": 0.0
+ },
+ {
+  "name": "ternary_2__nnadaptive_abs_sine__freq1",
+  "mode": "nn_adaptive",
+  "schedule_name": "abs_sine",
+  "adaptive": true,
+  "loss_family": "ternary",
+  "comparison_static_config": "ternary_2",
+  "variant_kind": "stage2_freq",
+  "static_weights": [
+   0.6,
+   0.2,
+   0.2
+  ],
+  "freq_rad_per_epoch": 1.0,
+  "phase_offset": 0.0
+ },
+ {
+  "name": "ternary_2__nnadaptive_abs_sine__freq4",
+  "mode": "nn_adaptive",
+  "schedule_name": "abs_sine",
+  "adaptive": true,
+  "loss_family": "ternary",
+  "comparison_static_config": "ternary_2",
+  "variant_kind": "stage2_freq",
+  "static_weights": [
+   0.6,
+   0.2,
+   0.2
+  ],
+  "freq_rad_per_epoch": 4.0,
+  "phase_offset": 0.0
+ },
+ {
+  "name": "ternary_2__nnadaptive_abs_sine__freq6",
+  "mode": "nn_adaptive",
+  "schedule_name": "abs_sine",
+  "adaptive": true,
+  "loss_family": "ternary",
+  "comparison_static_config": "ternary_2",
+  "variant_kind": "stage2_freq",
+  "static_weights": [
+   0.6,
+   0.2,
+   0.2
+  ],
+  "freq_rad_per_epoch": 6.0,
+  "phase_offset": 0.0
+ },
+ {
+  "name": "ternary_2__nnadaptive_abs_sine__freq8",
+  "mode": "nn_adaptive",
+  "schedule_name": "abs_sine",
+  "adaptive": true,
+  "loss_family": "ternary",
+  "comparison_static_config": "ternary_2",
+  "variant_kind": "stage2_freq",
+  "static_weights": [
+   0.6,
+   0.2,
+   0.2
+  ],
+  "freq_rad_per_epoch": 8.0,
+  "phase_offset": 0.0
+ },
+ {
+  "name": "ternary_2__nnadaptive_abs_sine__freq10",
+  "mode": "nn_adaptive",
+  "schedule_name": "abs_sine",
+  "adaptive": true,
+  "loss_family": "ternary",
+  "comparison_static_config": "ternary_2",
+  "variant_kind": "stage2_freq",
+  "static_weights": [
+   0.6,
+   0.2,
+   0.2
+  ],
+  "freq_rad_per_epoch": 10.0,
+  "phase_offset": 0.0
+ },
+ {
+  "name": "ternary_2__nnadaptive_abs_sine__freq12",
+  "mode": "nn_adaptive",
+  "schedule_name": "abs_sine",
+  "adaptive": true,
+  "loss_family": "ternary",
+  "comparison_static_config": "ternary_2",
+  "variant_kind": "stage2_freq",
+  "static_weights": [
+   0.6,
+   0.2,
+   0.2
+  ],
+  "freq_rad_per_epoch": 12.0,
+  "phase_offset": 0.0
+ },
+ {
+  "name": "ternary_2__nnadaptive_abs_sine__freq14",
+  "mode": "nn_adaptive",
+  "schedule_name": "abs_sine",
+  "adaptive": true,
+  "loss_family": "ternary",
+  "comparison_static_config": "ternary_2",
+  "variant_kind": "stage2_freq",
+  "static_weights": [
+   0.6,
+   0.2,
+   0.2
+  ],
+  "freq_rad_per_epoch": 14.0,
+  "phase_offset": 0.0
+ },
+ {
+  "name": "ternary_2__nnadaptive_abs_sine__freq16",
+  "mode": "nn_adaptive",
+  "schedule_name": "abs_sine",
+  "adaptive": true,
+  "loss_family": "ternary",
+  "comparison_static_config": "ternary_2",
+  "variant_kind": "stage2_freq",
+  "static_weights": [
+   0.6,
+   0.2,
+   0.2
+  ],
+  "freq_rad_per_epoch": 16.0,
+  "phase_offset": 0.0
+ },
+ {
+  "name": "ternary_2__nnadaptive_abs_sine__freq18",
+  "mode": "nn_adaptive",
+  "schedule_name": "abs_sine",
+  "adaptive": true,
+  "loss_family": "ternary",
+  "comparison_static_config": "ternary_2",
+  "variant_kind": "stage2_freq",
+  "static_weights": [
+   0.6,
+   0.2,
+   0.2
+  ],
+  "freq_rad_per_epoch": 18.0,
+  "phase_offset": 0.0
+ }
+]
